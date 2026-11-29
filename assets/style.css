@@ -117,3 +117,15 @@ main > section { max-width: 72ch; }
   color: var(--muted);
   font-size: 0.85rem;
 }
+
+.research-poem {
+    font-style: italic;
+    color: #777;
+    font-size: 0.95em;
+    margin-top: 2rem;
+}
+
+.research-poem h3 {
+    color: inherit;
+    font-weight: normal;
+}
